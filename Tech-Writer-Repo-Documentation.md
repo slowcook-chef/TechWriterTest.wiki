@@ -1,32 +1,34 @@
 # Tech Writer Exercise Documentation
-
+By Tomas
 ## Introduction
-Hello, I'm **Tomas**, and you are a *wonderful* developer who will understand my **code** & **intentions** after reading this WIKI.
+Hello, you *wonderful* developer who will understand my **code** & **intentions** after reading this WIKI.
 ### Project Overview
-I was assigned a Task that goes as follows:
-> You are provided with a project to work on. The project is a simple C++ console application that already implements the EOS SDK for authentication. You are to configure and implement EOS achievements in the project... <a href="https://github.com/yourusername/yourrepository/blob/main/README.md" target="_blank">Link to README</a>
+I was assigned a task that goes as follows:
+> You are provided with a project to work on. The project is a simple C++ console application that already implements the EOS SDK for authentication. You are to configure and implement EOS achievements in the project... [(continue)](https://github.com/slowcook-chef/TechWriterTest/blob/main/README.md#task)
 
-
-I basically have to build an achievement system using the [EOS SDK](https://dev.epicgames.com/docs/epic-online-services)
+Basically, I implemented the [EOS SDK](https://dev.epicgames.com/docs/epic-online-services/eos-overview) achievement interface in this repository.
 ### Key Features
+- Send a request to manually unlock an achievement
+- Ingest a stat to eventually unlock an achievement
+- Receive a notification when an achievements unlocks
 ### Technologies Used
-
+I used:
+- a MacBook PC running a [Windows virtual machine](https://www.parallels.com/) with [Visual Studio 2022](http://visualstudio.microsoft.com/) installed, *but* I recommend using a regular Windows PC.
+- Box.com, to download the original [project files](https://epicgames.box.com/s/kbancx9f7obfel0pfjyhyha8vqo5gv4b)
 ## Getting Started
 ### Prerequisites
-- The project you are going to work on, downloaded and unzipped. 
-- Download it from Box.com at [epicgames.box.com/~.](https://epicgames.box.com/s/kbancx9f7obfel0pfjyhyha8vqo5gv4b)
-- A Windows PC with [Visual Studio 2022](http://visualstudio.microsoft.com/) installed. 
-- An Epic Games account. 
+- An Epic Games account: 
+  - ***If*** you already have an Epic Games account, you can reuse it, you do not need to set up a new one.
   - You set up an Epic Games account in the Epic Games [Developer Portal](http://dev.epicgames.com/portal). 
   - As part of this you must set up an organization in the Epic Games Developer Portal. The organization can be whatever name you choose.
   - You do not need to configure the organization.
-  - If you already have an Epic Games account, you can reuse it, you do not need to set up a new one.
+  
 - A product in the Epic Games [Developer Portal](http://dev.epicgames.com/portal).
   - You do not need to configure the product.
   - You will need the various IDs associated with your product and organization for EOS SDK configuration.
   - These IDs are available from your product’s Product Settings page in the [Developer Portal](http://dev.epicgames.com/portal).
-- The EOS SDK in C downloaded from the Epic Games [Developer Portal](http://dev.epicgames.com/portal).
-  - The project you are going to work on uses **EOS SDK v1.16.4**.
+- The EOS SDK in **C** downloaded from [Epic Games](https://onlineservices.epicgames.com/en-US/sdk).
+  - The project you are going to work on uses [EOS SDK v1.16.4](https://dev.epicgames.com/docs/epic-online-services/release-notes#1164-cl36651368---2024-oct-08).
 ### Installation Guide
 ### Building the Project
 
