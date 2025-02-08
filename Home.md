@@ -15,6 +15,7 @@ Basically, I implemented the [EOS SDK](https://dev.epicgames.com/docs/epic-onlin
 I used:
 - MacBook running a [Windows virtual machine](https://www.parallels.com/) with [Visual Studio 2022](http://visualstudio.microsoft.com/) installed, *but* I recommend using a regular Windows PC.
 - Box.com, to download the original [project files](https://epicgames.box.com/s/kbancx9f7obfel0pfjyhyha8vqo5gv4b)
+- C++ for Desktop Development
 ## Getting Started
 ### Prerequisites
 - An Epic Games account: 
@@ -27,7 +28,7 @@ I used:
   - You will need the various IDs associated with your product and organization for EOS SDK configuration.
   - These IDs are available from your product’s Product Settings page in the [Developer Portal](http://dev.epicgames.com/portal).
   - You do not need to configure the product.
-- The EOS SDK in **C** downloaded from [Epic Games](https://onlineservices.epicgames.com/en-US/sdk).
+- The EOS SDK in **C** downloaded from [Epic Games](https://onlineservices.epicgames.com/en-US/sdk#:~:text=Download%20Epic%20Online%20Services%20SDK).
   - The project you are going to work on uses [EOS SDK v1.16.4](https://dev.epicgames.com/docs/epic-online-services/release-notes#1164-cl36651368---2024-oct-08).
 ### Installation Guide
 ### Building the Project
