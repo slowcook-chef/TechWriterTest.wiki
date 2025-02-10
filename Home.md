@@ -98,10 +98,9 @@ struct SDKConfig
     - Go to the directory *StubGame -> StubGame -> sdk -> Bin* and copy the ```EOSSDK-Win64-Shipping.dll```
       - Paste the ```EOSSDK-Win64-Shipping.dll``` file into the *StubGame -> X64 -> Debug* folder
     - Run the program once more, and voila it will work!
-Have fun eating pancakes.
+
+Have fun eating pancakes 🥞!
 
 ### Notes
 
-It took me a while to understand the documentation for the first time, but after understanding the design patterns that the SDK developers intended it became easier to write my own functions. I do believe there is an opportunity for improvement of the EOS SDK documentation by adding visual aides, code examples, and color coding, its too gray. 
-
-    
+It took me a while to understand the [documentation ](https://dev.epicgames.com/docs/game-services/achievements) for the first time, but after understanding the design patterns that the SDK developers intended it became easier to write my own functions. I do believe there is an opportunity for improvement of the EOS SDK documentation by adding visual aides, code examples, and color coding some of the text, its too gray. 
