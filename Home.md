@@ -25,7 +25,7 @@ I used:
   - You do not need to configure the organization.
   
 - A **product** in the Epic Games [Developer Portal](http://dev.epicgames.com/portal).
-  - You will need the various IDs associated with your product and organization for EOS SDK configuration.
+  - You will need the various IDs associated with your product and organization for [EOS SDK](https://dev.epicgames.com/docs/epic-online-services/eos-get-started/eos-introduction) configuration.
   - These IDs are available from your product’s Product Settings page in the [Developer Portal](http://dev.epicgames.com/portal).
   - You do need to configure the product.
     - First, create an Achievement that DOESNT take a stat. Name it whatever you want. 
